@@ -1,4 +1,9 @@
 "use strict"
+function className(obj) {
+  return Object.prototype.toString.call(obj)
+    .slice(8, -1)
+    .toUpperCase();
+}
 
 	var daysNames=[];
 	var monthsNames=[];
